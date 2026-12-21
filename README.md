@@ -217,6 +217,7 @@ These guys below contributed with content, translations and more. What are you w
     - [Laracasts: Enhancing Select Elements](https://laracasts.com/series/laravel-5-fundamentals/episodes/24) \#Front-End \#Elixir
     - [Laracasts: When You Want a View Partial to Always Receive Data](https://laracasts.com/series/laravel-5-fundamentals/episodes/25)
     - [Laracasts: Loose Ends and Wrapping Up](https://laracasts.com/series/laravel-5-fundamentals/episodes/27)
+    - [LearnX](https://learnx.pro) - AI exam prep and quiz generator that turns PDFs, lecture slides, and class notes into exam-style practice quizzes with spaced repetition and a personalized study plan (free to start).
 
 ## Tutorial
 
